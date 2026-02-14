@@ -69,4 +69,8 @@ venv.bak/
 # Local development
 .local
 
-public/
+# Build output
+dist/
+
+# Vite
+.vite/

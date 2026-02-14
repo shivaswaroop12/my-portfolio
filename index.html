@@ -1,243 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shiva Swaroop N K - Cloud Infrastructure Engineer</title>
-    <meta name="description" content="Cloud Infrastructure Engineer specializing in Kubernetes, Terraform, and cloud-native architectures. Co-organizer of Stockholm CNCF community.">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary Meta Tags -->
+    <title>Shivaswaroop N K - Cloud-Native Engineer | Kubernetes Specialist</title>
+    <meta name="title" content="Shivaswaroop N K - Cloud-Native Engineer | Kubernetes Specialist" />
+    <meta name="description" content="DevOps Engineer with 3+ years of experience in Kubernetes orchestration, infrastructure automation, and cloud-native deployments. Currently pursuing MSc at KTH Stockholm." />
+    <meta name="keywords" content="Kubernetes, DevOps, Cloud Engineer, AWS, Terraform, GitOps, ArgoCD, Stockholm, KTH" />
+    <meta name="author" content="Shivaswaroop Nittoor Krishnamurthy" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0A0E27" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://shivu.io/" />
+    <meta property="og:title" content="Shivaswaroop N K - Interactive K8s Portfolio" />
+    <meta property="og:description" content="Explore my professional journey visualized as a Kubernetes cluster. Cloud-Native Engineer with 3+ years of experience." />
+    <meta property="og:image" content="https://shivu.io/og-image.jpg" />
+    <meta property="og:site_name" content="Shivaswaroop N K Portfolio" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://shivu.io/" />
+    <meta name="twitter:title" content="Shivaswaroop N K - Cloud-Native Engineer" />
+    <meta name="twitter:description" content="Interactive Kubernetes-themed portfolio showcasing cloud infrastructure expertise" />
+    <meta name="twitter:image" content="https://shivu.io/twitter-card.jpg" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☸️</text></svg>" />
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://shivu.io/" />
+
+    <!-- Plausible Analytics -->
+    <script defer data-domain="shivu.io" src="https://plausible.io/js/script.js"></script>
+
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Shivaswaroop Nittoor Krishnamurthy",
+      "jobTitle": "DevOps Engineer",
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "KTH Royal Institute of Technology"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "M.S. Ramaiah Institute of Technology"
+        }
+      ],
+      "url": "https://shivu.io",
+      "sameAs": [
+        "https://github.com/shivaswaroop40",
+        "https://linkedin.com/in/shivaswaroop-nittoor-krishnamurthy-67551a14b"
+      ],
+      "knowsAbout": ["Kubernetes", "AWS", "Terraform", "GitOps", "Cloud Architecture", "Docker", "ArgoCD"],
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Youmoni"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Stockholm",
+        "addressCountry": "SE"
+      }
+    }
+    </script>
+
+    <!-- Preconnect to external resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 </head>
 <body>
-    <nav class="nav">
-        <div class="nav-container">
-            <a href="#" class="nav-brand">Shiva Swaroop</a>
-            <div class="nav-links">
-                <a href="#about">About</a>
-                <a href="#experience">Experience</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </div>
-            <div class="nav-actions">
-                <button class="theme-toggle" aria-label="Toggle dark mode">
-                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <circle cx="12" cy="12" r="5"/>
-                        <line x1="12" y1="1" x2="12" y2="3"/>
-                        <line x1="12" y1="21" x2="12" y2="23"/>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
-                        <line x1="1" y1="12" x2="3" y2="12"/>
-                        <line x1="21" y1="12" x2="23" y2="12"/>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
-                    </svg>
-                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-                    </svg>
-                </button>
-                <button class="nav-toggle" aria-label="Menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </div>
-        </div>
-    </nav>
-
-    <main>
-        <section class="hero">
-            <div class="container">
-                <h1>Cloud Infrastructure Engineer</h1>
-                <p class="lead">I design and build scalable cloud infrastructure using Kubernetes, Terraform, and cloud-native technologies. Currently working as DevOps Engineer at Youmoni and pursuing my MSc at KTH Royal Institute of Technology.</p>
-                <p class="subtitle">Co-organizer of Stockholm CNCF community</p>
-                <div class="hero-links">
-                    <a href="https://github.com/shivaswaroop40" target="_blank" rel="noopener">GitHub</a>
-                    <a href="https://linkedin.com/in/shivaswaroop-nittoor-krishnamurthy-67551a14b" target="_blank" rel="noopener">LinkedIn</a>
-                    <a href="mailto:shivaswaroop40@gmail.com">Email</a>
-                </div>
-            </div>
-        </section>
-
-        <section id="about" class="section">
-            <div class="container">
-                <h2>About</h2>
-                <div class="about-content">
-                    <div class="about-text">
-                        <p>I'm a Cloud Infrastructure Engineer based in Stockholm, Sweden, with over 3 years of experience designing and optimizing large-scale cloud systems.</p>
-                        <p>At Youmoni, I'm leading the migration from Docker Swarm to EKS and implementing GitOps pipelines. Previously at Infinite Computer Solutions, I reduced infrastructure provisioning time by 30% and improved deployment efficiency by 35%.</p>
-                        <p>I'm passionate about cloud-native technologies and actively contribute to the community as a co-organizer of the Stockholm CNCF group, where I host meetups and speak at events across Scandinavia.</p>
-                    </div>
-                    <div class="about-location">
-                        <p><strong>Location</strong><br>Stockholm, Sweden</p>
-                        <p><strong>Education</strong><br>MSc Communication Systems<br>KTH Royal Institute of Technology</p>
-                        <p><strong>Focus Areas</strong><br>Cloud Infrastructure<br>Kubernetes & GitOps<br>Network Security</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="experience" class="section section-gray">
-            <div class="container">
-                <h2>Experience</h2>
-                
-                <div class="experience-item">
-                    <div class="experience-header">
-                        <div>
-                            <h3>DevOps Engineer</h3>
-                            <p class="company">Youmoni, Stockholm</p>
-                        </div>
-                        <p class="period">May 2025 – Present</p>
-                    </div>
-                    <ul>
-                        <li>Designing large-scale cloud infrastructure provisioning for backend services on AWS</li>
-                        <li>Leading migration of production workloads from Docker Swarm to EKS</li>
-                        <li>Implementing GitOps pipelines with ArgoCD for continuous deployment</li>
-                        <li>Enforcing security policies using Kyverno across Kubernetes clusters</li>
-                    </ul>
-                    <div class="tags">
-                        <span>AWS</span>
-                        <span>Kubernetes</span>
-                        <span>Terraform</span>
-                        <span>ArgoCD</span>
-                        <span>Kyverno</span>
-                        <span>Python</span>
-                    </div>
-                </div>
-
-                <div class="experience-item">
-                    <div class="experience-header">
-                        <div>
-                            <h3>Software Engineer</h3>
-                            <p class="company">Infinite Computer Solutions, Bengaluru</p>
-                        </div>
-                        <p class="period">March 2021 – July 2024</p>
-                    </div>
-                    <ul>
-                        <li>Reduced infrastructure provisioning time by 30% through optimized Terraform modules</li>
-                        <li>Improved deployment efficiency by 35% via cross-functional collaboration</li>
-                        <li>Built and maintained CI/CD pipelines on GitLab integrated with ArgoCD</li>
-                        <li>Led software supply chain security implementations using Buildah and Cosign</li>
-                        <li>Enhanced network security with firewall rules, VPNs, and compliance policies</li>
-                    </ul>
-                    <div class="tags">
-                        <span>AWS</span>
-                        <span>Azure</span>
-                        <span>Terraform</span>
-                        <span>GitLab</span>
-                        <span>Kubernetes</span>
-                        <span>Ansible</span>
-                    </div>
-                </div>
-
-                <div class="education-section">
-                    <h3>Education</h3>
-                    <div class="education-items">
-                        <div class="education-item">
-                            <div>
-                                <h4>Master of Science in Communication Systems</h4>
-                                <p>KTH Royal Institute of Technology, Stockholm</p>
-                            </div>
-                            <p class="period">2024 – 2026</p>
-                        </div>
-                        <div class="education-item">
-                            <div>
-                                <h4>Bachelor of Engineering in Telecommunication</h4>
-                                <p>M.S Ramaiah Institute of Technology, Bengaluru</p>
-                            </div>
-                            <p class="period">2017 – 2021</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="section">
-            <div class="container">
-                <h2>Selected Projects</h2>
-                
-                <div class="project">
-                    <h3>Kubernetes in a Datacenter Network</h3>
-                    <p>Configured hybrid edge/cloud setup with two Kubernetes clusters using VXLAN for secure overlay networking. Deployed Llama2 LLM as distributed microservices and implemented RDMA over fabric for ultra-low latency remote storage access.</p>
-                    <p class="project-meta">KTH Royal Institute of Technology • January – March 2025</p>
-                </div>
-
-                <div class="project">
-                    <h3>Network Systems Security Implementation</h3>
-                    <p>Built enterprise-grade secure networked system with complete PKI implementation using XCA and OpenSSL. Configured certificate-based authentication, advanced IPTables firewall rules, and hardened NextCloud deployments with SSL/TLS.</p>
-                    <p class="project-meta">KTH Royal Institute of Technology • January – March 2025</p>
-                </div>
-
-                <div class="project">
-                    <h3>Email Security with GPG</h3>
-                    <p>Implemented comprehensive email encryption system using GNU Privacy Guard on Linux. Built end-to-end encryption with digital signatures and key management infrastructure for secure communication.</p>
-                    <p class="project-meta">KTH Royal Institute of Technology • November 2024 – January 2025</p>
-                </div>
-
-                <div class="project">
-                    <h3>ISP Implementation</h3>
-                    <p>Designed software-based ISP model using Kathara network emulation. Implemented OSPF for internal routing optimization and BGP for external connectivity across autonomous systems.</p>
-                    <p class="project-meta">KTH Royal Institute of Technology • August – October 2024</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="section section-gray">
-            <div class="container">
-                <h2>Speaking & Community</h2>
-                <div class="speaking-list">
-                    <div class="speaking-item">
-                        <div>
-                            <h4>Platform Engineering Best Practices</h4>
-                            <p>Stockholm Platform Engineering Community Event</p>
-                        </div>
-                        <p class="date">October 2025</p>
-                    </div>
-                    <div class="speaking-item">
-                        <div>
-                            <h4>Cloud Native Security & Panel Discussion</h4>
-                            <p>Stockholm Cloud Native Community Group</p>
-                        </div>
-                        <p class="date">February 2025</p>
-                    </div>
-                    <div class="speaking-item">
-                        <div>
-                            <h4>Kubernetes in Production</h4>
-                            <p>Finland Cloud Native Community Group Meetup</p>
-                        </div>
-                        <p class="date">February 2025</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="section">
-            <div class="container">
-                <h2>Get in Touch</h2>
-                <p class="contact-intro">I'm always interested in discussing cloud infrastructure, speaking opportunities, or collaboration on interesting projects.</p>
-                <div class="contact-links">
-                    <a href="mailto:shivaswaroop40@gmail.com" class="contact-link">
-                        <strong>Email</strong>
-                        <span>shivaswaroop40@gmail.com</span>
-                    </a>
-                    <a href="https://linkedin.com/in/shivaswaroop-nittoor-krishnamurthy-67551a14b" target="_blank" rel="noopener" class="contact-link">
-                        <strong>LinkedIn</strong>
-                        <span>Connect with me</span>
-                    </a>
-                    <a href="https://github.com/shivaswaroop40" target="_blank" rel="noopener" class="contact-link">
-                        <strong>GitHub</strong>
-                        <span>@shivaswaroop40</span>
-                    </a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Shiva Swaroop N K. Cloud Infrastructure Engineer based in Stockholm, Sweden.</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
 </body>
 </html>
